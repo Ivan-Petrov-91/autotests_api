@@ -28,7 +28,7 @@ class Fake:
         """
         return self.faker.uuid4()
 
-    def email(self, domain: str | None) -> str:
+    def email(self, domain: str | None = None) -> str:
         """
         Генерирует случайный email.
 
