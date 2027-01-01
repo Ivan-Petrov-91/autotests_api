@@ -70,7 +70,6 @@ class TestExercises:
 
         validate_json_schema(response.json(), response_data.model_json_schema())
 
-
     def test_delete_exercise(
         self,
         exercises_client: ExercisesClient,
