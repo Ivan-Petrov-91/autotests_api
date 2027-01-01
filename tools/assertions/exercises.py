@@ -68,8 +68,8 @@ def assert_update_exercise_response(
     """
     Проверяет, что ответ на обновление упражнения соответствует данным из запроса.
 
-    :param update_exercise_request: Исходный запрос на обновление упражнения.
-    :param update_exercise_response: Ответ API с обновленными данными упражнения.
+    :param request: Исходный запрос на обновление упражнения.
+    :param response: Ответ API с обновленными данными упражнения.
     :raises AssertionError: Если хотя бы одно поле не совпадает.
     """
     assert_equal(response.exercise.title, request.title, "title")
